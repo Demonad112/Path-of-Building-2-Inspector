@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.env
+# local build codes / reports
+*.pob2.txt
+pob2_decoded_report.md
+code.txt
+/pob2-engine/
+dist/

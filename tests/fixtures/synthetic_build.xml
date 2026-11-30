@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+	<Build level="80" targetVersion="0_1" className="Witch" ascendClassName="None" mainSocketGroup="1" viewMode="CALCS">
+		<PlayerStat stat="Life" value="1000"/>
+		<PlayerStat stat="TotalDPS" value="100"/>
+		<PlayerStat stat="CombinedDPS" value="100"/>
+		<PlayerStat stat="TotalEHP" value="800"/>
+	</Build>
+	<Tree activeSpec="1">
+		<Spec title="Synthetic" treeVersion="0_5" classId="1" ascendClassId="0" nodes="4739,22419,18407,47555,51184" secondaryAscendClassId="0">
+			<Sockets/>
+		</Spec>
+	</Tree>
+	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum">
+		<SkillSet id="1">
+			<Skill enabled="true" label="Fireball" mainActiveSkill="1" includeInFullDPS="false">
+				<Gem nameSpec="Fireball" gemId="Metadata/Items/Gem/SkillGemFireball" level="20" quality="0" enabled="true" count="1"/>
+				<Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SupportGemControlledDestruction" level="1" quality="0" enabled="true" count="1"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Items activeItemSet="1">
+		<Item id="1">
+Rarity: RARE
+Doom Loop
+Sapphire Ring
+Item Level: 80
+Implicits: 1
++25% to Cold Resistance
++20 to maximum Life
++15% to Fire Resistance
+		</Item>
+		<Item id="2">
+Rarity: RARE
+Gale Robe
+Hexer's Robe
+Item Level: 80
++60 to maximum Energy Shield
++30 to maximum Life
+		</Item>
+		<ItemSet id="1">
+			<Slot name="Ring 1" itemId="1"/>
+			<Slot name="Body Armour" itemId="2"/>
+		</ItemSet>
+	</Items>
+	<Config activeConfigSet="1">
+		<ConfigSet id="1"/>
+	</Config>
+	<Notes>Synthetic test build for pob2-workbench.</Notes>
+</PathOfBuilding2>
