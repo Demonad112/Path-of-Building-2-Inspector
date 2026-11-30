@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pob2-workbench"
+version = "0.1.0"
+description = "Decode, inspect and live-optimize Path of Building 2 (PoE2) builds with PoB2's own headless LuaJIT calculation engine."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["path-of-exile-2", "path-of-building", "poe2", "dps", "optimizer", "mcp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Topic :: Games/Entertainment",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+pob2-workbench = "pob2_workbench.cli:main"
+pob2-workbench-mcp = "pob2_workbench.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/Demonad112/Path-of-Building-2-Inspector"
+Issues = "https://github.com/Demonad112/Path-of-Building-2-Inspector/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pob2_workbench = ["lua/*.lua"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: needs luajit, git and network access (skipped when luajit is missing)"]
